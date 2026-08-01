@@ -1,0 +1,6 @@
+{
+  "name": "Royal Enfield Hunter 350",
+  "description": "Ultra-premium cinematic product launch for the Royal Enfield Hunter 350 featuring interactive 3D WebGL presentation, specifications, audio engine simulator, and test ride bookings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
